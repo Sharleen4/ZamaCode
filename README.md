@@ -36,8 +36,8 @@ app/
   (tabs)/profile.tsx      Account + subscription status
   subject/[id].tsx        Subject detail / daily Maths quiz gate
 components/               SubjectCard, LockedOverlay, ExamItem, Header
-firebase/                config, auth, subscriptions, freeQuestions, curriculum
-store/                   useAuthStore, useSubjectStore
+firebase/               config, auth, subscriptions, freeQuestions, curriculum
+store/                  useAuthStore, useSubjectStore
 functions/index.ts       checkExpiry + rotateDailyQuestions scheduled jobs
 theme/                   colors, typography
 ```
